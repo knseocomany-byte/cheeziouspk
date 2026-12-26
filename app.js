@@ -1,3 +1,10 @@
+if (!document.querySelector('link[rel~="icon"]')) {
+  const icon = document.createElement('link');
+  icon.rel = 'icon';
+  icon.type = 'image/svg+xml';
+  icon.href = 'favicon.svg';
+  document.head.appendChild(icon);
+}
 
 const products=[
 {id:'crown',name:'Crown Crust Pizza',cat:'Pizza',price:2050,img:'https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=900&q=85',desc:'A signature cheesy pizza experience with a rich blend of chicken, vegetables and special sauce.'},
