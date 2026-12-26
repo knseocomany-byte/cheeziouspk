@@ -23,5 +23,9 @@ A responsive, multi-page front-end redesign concept using the requested Cheeziou
 ## Run
 Open `index.html` in a browser. No build step is required.
 
+## Vercel
+The repository is configured for Vercel as a static site. Deploy from the
+repository root; `index.html` is the main entry file.
+
 ## Important
 This is an independent visual prototype, not an official Cheezious website and not affiliated with Cheezious. Menu items/prices and offers are illustrative. The branch directory is a sample and must be verified before visiting. Cart, checkout, tracking and forms are front-end demonstrations only; no orders, payments or messages are sent to Cheezious. Images are loaded from Unsplash and Google Fonts require an internet connection.
