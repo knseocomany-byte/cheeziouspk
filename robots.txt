@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /cart
+Disallow: /checkout
+Disallow: /track-order
+
+Sitemap: https://cheeziouspk.vercel.app/sitemap.xml
