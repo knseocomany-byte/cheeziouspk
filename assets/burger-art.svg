@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#fff4c4"/>
+      <stop offset="1" stop-color="#ffdc64"/>
+    </linearGradient>
+    <linearGradient id="bun" x2="0" y2="1">
+      <stop stop-color="#f8c56d"/>
+      <stop offset="1" stop-color="#d88735"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="17" stdDeviation="16" flood-color="#855323" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="134" cy="90" r="85" fill="#fff9e5" opacity=".65"/>
+  <circle cx="665" cy="416" r="112" fill="#fff9e5" opacity=".55"/>
+  <ellipse cx="398" cy="369" rx="244" ry="37" fill="#c99c39" opacity=".22"/>
+  <g filter="url(#shadow)">
+    <path d="M190 238c7-95 87-151 210-151s203 56 210 151z" fill="url(#bun)"/>
+    <g fill="#fff1bc">
+      <ellipse cx="315" cy="144" rx="5" ry="10" transform="rotate(-35 315 144)"/>
+      <ellipse cx="391" cy="117" rx="5" ry="10" transform="rotate(18 391 117)"/>
+      <ellipse cx="465" cy="143" rx="5" ry="10" transform="rotate(-20 465 143)"/>
+      <ellipse cx="350" cy="185" rx="5" ry="10" transform="rotate(35 350 185)"/>
+      <ellipse cx="440" cy="184" rx="5" ry="10" transform="rotate(-30 440 184)"/>
+    </g>
+    <path d="M194 247h412l-31 34H221z" fill="#176b3a"/>
+    <path d="m212 276 38 14 43-12 44 14 43-13 48 14 42-14 49 14 38-17 19 39H223z" fill="#f5d857"/>
+    <path d="M222 304c20-17 37-17 57 0s38 17 58 0 39-17 59 0 39 17 59 0 39-17 59 0 39 17 60 0l17 35H210z" fill="#b53f29"/>
+    <path d="M210 336h381c-13 25-42 38-78 38H288c-36 0-65-13-78-38z" fill="url(#bun)"/>
+  </g>
+  <g fill="#176b3a">
+    <path d="M126 320c16-34 46-37 62-29-12 22-34 39-62 29z"/>
+    <path d="M139 344c21-26 48-23 60-10-17 17-39 25-60 10z"/>
+  </g>
+</svg>

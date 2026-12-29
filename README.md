@@ -23,6 +23,11 @@ A responsive, multi-page front-end redesign concept using the requested Cheeziou
 ## Run
 Open `index.html` in a browser. No build step is required.
 
+## Experience and performance
+The short branded intro appears once per browser session and can be skipped. Motion
+is reduced for visitors who prefer reduced animations. Images load lazily where
+possible, with local illustrated fallbacks if a remote food photo cannot load.
+
 ## Vercel
 The repository is configured for Vercel as a static site. Deploy from the
 repository root; `index.html` is the main entry file.
